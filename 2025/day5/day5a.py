@@ -36,7 +36,8 @@ def process_input( filename: str ) -> None:
          if check_ingredient_in_ranges( ingredient, ranges ):
             valid.append(ingredient)
 
-      print( f"Valid ingredients: {len(valid)}" )
+      print( f"Valid ingredients: {valid}" )
+      print( f"Number of valid ingredients: {len(valid)}" )
 
 if __name__ == "__main__":
    parser = argparse.ArgumentParser( description = 'Day 5a' )
